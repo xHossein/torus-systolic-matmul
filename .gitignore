@@ -1,0 +1,24 @@
+# Vivado / xsim simulation & build artifacts
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+*.vcd
+.Xil/
+
+# Vivado project & synthesis outputs
+*.xpr
+*.srcs/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
